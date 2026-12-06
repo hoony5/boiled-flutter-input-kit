@@ -1,0 +1,18 @@
+.dart_tool/
+build/
+coverage/
+.pub/
+.DS_Store
+pubspec.lock
+.idea/
+
+# Local agent configuration
+/AGENTS.md
+/.agent/
+
+/.dart_tool/
+/build/
+/pubspec.lock
+/pubspec_overrides.yaml
+/AGENTS.md
+/.agent/

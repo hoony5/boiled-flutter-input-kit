@@ -1,0 +1,24 @@
+name: flutter_ime_input_kit
+description: Korean IME-safe text formatting, input normalization and debounced query lifecycle.
+version: 0.2.1
+publish_to: none
+repository: https://github.com/hoony5/boiled-flutter-input-kit
+issue_tracker: https://github.com/hoony5/boiled-flutter-input-kit/issues
+environment:
+  sdk: ^3.13.0
+dependencies:
+  flutter:
+    sdk: flutter
+  characters: ^1.4.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: false
+
+topics:
+  - flutter
+  - ime
+  - input
+  - debounce
